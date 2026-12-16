@@ -7,7 +7,7 @@ This repository contains the code, data and results of our project on the perfor
 
 The analyses vary three factors: the **dataset size**, the **query selectivity** (search radius) and the **data density** (low- and high-density regions). The full methodology and the discussion of the results are given in the report.
 
-## Repository structure
+## Repository structure (of the group4a_codes_and_results.zip folder)
 
 ```
 .
@@ -70,3 +70,4 @@ The `res_tinker/` folder contains, for each benchmark, the raw measurements of e
 ## Use of AI
 
 AI assistants were used during this project, in particular to generate most of the code. Details are given in the AI-use declaration of the report.
+AI assistants also fully wrote this README.
